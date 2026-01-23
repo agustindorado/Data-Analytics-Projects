@@ -31,17 +31,18 @@ Visualizing the invisible links between attributes.
   - Analyzed the relationship between *Chest Pain Type* and *Blood Pressure*.
   - Visualized the impact of *Exercise-Induced Angina* on heart rate slopes.
 
-### 3. Statistical Learning
-(Note: Based on project snippets)
-- Implementation of **Clustering Algorithms** (EM, PAM) to group patients based on physiological similarity.
-- Usage of **BIC (Bayesian Information Criterion)** for model selection.
+### 3. Statistical Learning & Dimensionality Reduction
+Uncovering hidden structures in high-dimensional space.
+- **Principal Component Analysis (PCA):** Reduced dimensionality (14 variables) to visualize complex patient profiles on 2D biplots, validating the separability of disease clusters and identifying dominant variance contributors.
+- **Clustering Algorithms:** Implemented **EM (Expectation-Maximization)** and **PAM (Partition Around Medoids)** to group patients based on physiological similarity.
+- **Model Selection:** Utilized **BIC (Bayesian Information Criterion)** to scientifically determine the optimal number of clusters.
 
 ## 🛠️ Technologies & Libraries
 
 This project is built entirely in **R Markdown**.
 
 * **Core:** `tidyverse`, `dplyr`, `stringr`
-* **Visualization:** `ggplot2`, `GGally`, `factoextra`, `corrplot`
+* **Visualization:** `ggplot2`, `GGally`, `factoextra` (PCA/Clustering Viz), `corrplot`
 * **Statistical Modeling:** `mice` (Imputation), `cluster`, `mclust`
 * **Geospatial:** `leaflet`, `sf`
 
@@ -61,7 +62,7 @@ This project is built entirely in **R Markdown**.
     ```r
     install.packages(c("tidyverse", "mice", "GGally", "factoextra", "mclust", "corrplot"))
     ```
-3.  **Run the Notebook**: Open `Statistical Learning applied in Cardiac Health.Rmd` in RStudio or read the HTML file.
+3.  **Run the Notebook**: Open `Statistical Learning applied in Cardiac Health.Rmd` in RStudio or read the HTML file with everything already run.
 
 ## 👥 Authority
 
